@@ -1,0 +1,16 @@
+{
+  "name": "collections",
+  "version": "1.0.0",
+  "title": "مكتبة collections للغة APL",
+  "description": "كلمات عربية إضافية للغة APL (collections).",
+  "entry": "collections_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "collections"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-collections"
+}
