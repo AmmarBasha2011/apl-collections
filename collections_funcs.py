@@ -34,5 +34,5 @@ COLLECTIONS_HELP = [
 
 # Import detection
 IMPORT_NAME = "collections"
-IMPORT_CHECK = "collections\."
+IMPORT_CHECK = r"collections\."
 IMPORT_STATEMENT = "import collections"
