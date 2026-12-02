@@ -12,6 +12,12 @@ COLLECTIONS_FUNCS = {
     "عنصر_أكثر": "collections.Counter.most_common",
     
     # فئات (Classes)
+    "سلسلة_مرتبة": "collections.OrderedDict",
+    "صف_انتظار": "collections.deque",
+    "صف_انتظار_محدود": "collections.deque",
+    "صف_مسمى": "collections.namedtuple",
+    "عد_عناصر": "collections.Counter",
+    "قاموس_افتراضي": "collections.defaultdict",
 }
 
 COLLECTIONS_PATTERN = r"(?<![\w.\u0600-\u06FF])(" + "|".join(sorted(COLLECTIONS_FUNCS.keys(), key=len, reverse=True)) + r")\s*\("
