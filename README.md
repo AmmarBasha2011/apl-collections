@@ -25,6 +25,12 @@
 | `عداد` | `collections.Counter` | دالة |
 | `قائمة_مزدوجة` | `collections.deque` | دالة |
 | `عنصر_أكثر` | `collections.Counter.most_common` | دالة |
+| `سلسلة_مرتبة` | `collections.OrderedDict` | دالة |
+| `صف_انتظار` | `collections.deque` | دالة |
+| `صف_انتظار_محدود` | `collections.deque` | دالة |
+| `صف_مسمى` | `collections.namedtuple` | دالة |
+| `عد_عناصر` | `collections.Counter` | دالة |
+| `قاموس_افتراضي` | `collections.defaultdict` | دالة |
 
 ## الملفات
 
